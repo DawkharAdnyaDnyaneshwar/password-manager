@@ -30,6 +30,7 @@ class App extends Component {
       website,
       username,
       password,
+      color: colors[Math.floor(Math.random() * colors.length)],
     }
 
     this.setState(prevState => ({
@@ -37,7 +38,6 @@ class App extends Component {
       website: '',
       username: '',
       password: '',
-      color: colors[Math.floor(Math.random() * colors.length)],
     }))
   }
 
@@ -136,6 +136,7 @@ class App extends Component {
               <input
                 className="input-el"
                 placeholder="Enter Password"
+                type="password"
                 value={password}
                 onChange={this.changePasswordInput}
               />
@@ -150,11 +151,11 @@ class App extends Component {
             className="password-manager-lg-img"
           />
         </div>
-        <div className="password-details-container">
+        <div className="output-container">
           <div className="header">
             <div className="password-count-container">
-              <h1 className="heading">Your Passwords</h1>
-              <button className="count-btn">{passwordList.length}</button>
+              <h1 className="heading less-font-size">Your Passwords</h1>
+              <p className="count">{passwordList.length}</p>
             </div>
             <div className="search-container">
               <img
@@ -167,6 +168,7 @@ class App extends Component {
                 className="search-el"
                 value={search}
                 onChange={this.changeSearchValue}
+                placeholder="search"
               />
             </div>
           </div>
@@ -187,7 +189,7 @@ class App extends Component {
                   <img
                     src="https://assets.ccbp.in/frontend/react-js/no-passwords-img.png"
                     className="no-password-img"
-                    alt="no password"
+                    alt="no passwords"
                   />
                   <p className="no-password">No Passwords</p>
                 </div>
@@ -219,21 +221,23 @@ const Password = props => {
 
   return (
     <li className="password-detail-container">
-      <div className="initial-container">
-        <p className={`initial ${color}`}>{website[0].toUpperCase()}</p>
-      </div>
-      <div className="detail-container">
-        <p className="detail">{website}</p>
-        <p className="detail">{username}</p>
-        {showPassword ? (
-          <p className="detail">{password}</p>
-        ) : (
-          <img
-            src="https://assets.ccbp.in/frontend/react-js/password-manager-stars-img.png"
-            className="stars"
-            alt="stars"
-          />
-        )}
+      <div className="info-container">
+        <div className="initial-container">
+          <p className={`initial ${color}`}>{website[0].toUpperCase()}</p>
+        </div>
+        <div className="detail-container">
+          <p className="detail">{website}</p>
+          <p className="detail">{username}</p>
+          {showPassword ? (
+            <p className="detail">{password}</p>
+          ) : (
+            <img
+              src="https://assets.ccbp.in/frontend/react-js/password-manager-stars-img.png"
+              className="stars"
+              alt="stars"
+            />
+          )}
+        </div>
       </div>
       <button
         className="delete-btn"

@@ -10,3 +10,542 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+.purple {
+  background-color: #7683cb;
+}
+
+.yellow {
+  background-color: #f59e0b;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.green {
+  background-color: #10b981;
+}
+
+.peacock-green {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.blue {
+  background-color: #0ea5e9;
+}
+
+.main-container {
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom, #9ba9eb, #c3caea);
+  font-family: 'Roboto';
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.logo-container {
+  width: 90vw;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.app-logo {
+  width: 100px;
+  margin: 15px;
+}
+
+.input-container {
+  background-color: #5763a5;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 90%;
+  margin: 10px;
+}
+
+.output-container {
+  background-color: #5763a5;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 90%;
+  margin: 10px;
+}
+
+.password-manager-sm-img {
+  width: 90%;
+  margin: 10px;
+}
+
+.form-container {
+  background-color: #454f84;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.heading {
+  color: #f8fafc;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.less-font-size {
+  font-size: 14px;
+  font-weight: 400;
+  align-self: flex-end;
+}
+
+.input-el-container {
+  display: flex;
+  background-color: #f8fafc;
+  width: 90%;
+  border-radius: 5px;
+  height: 40px;
+  margin-bottom: 20px;
+}
+
+.input-el-icon {
+  width: 15px;
+  height: 15px;
+  margin: 10px;
+}
+
+.input-el {
+  font-size: 12px;
+  border: none;
+  border-left: 1px solid #b6c3ca;
+  padding: 5px;
+  border-radius: 5px;
+  outline: none;
+  width: 100%;
+}
+
+.input-el::placeholder {
+  color: #94a3b8;
+}
+
+.custom-btn {
+  border: none;
+  padding: 10px 30px 10px 30px;
+  background-color: #0b69ff;
+  font-size: 14px;
+  color: #ffffff;
+  border-radius: 10px;
+  outline: none;
+  align-self: flex-end;
+}
+
+.password-manager-lg-img {
+  display: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.password-count-container {
+  display: flex;
+  gap: 8px;
+}
+
+.count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  border-radius: 20px;
+  border: 1px solid #f8fafc;
+  width: 25px;
+  height: 15px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.search-container {
+  width: 50%;
+  background-color: #f8fafc;
+  display: flex;
+  margin: 5px;
+  height: 20px;
+  margin-top: 12px;
+  align-self: flex-start;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.search-el {
+  border: none;
+  border-left: 1px solid #b6c3ca;
+  font-size: 12px;
+  width: 100%;
+  outline: none;
+}
+
+.search-el::placeholder {
+  color: #94a3b8;
+}
+
+.hr-line {
+  border: 1px solid #b6c3ca;
+  width: 100%;
+  margin-top: 0;
+}
+
+.show-password-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.label-for-show-password {
+  align-self: flex-end;
+  color: #ffffff;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.checkbox-el {
+  margin: 5px;
+}
+
+.password-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 100%;
+  list-style-type: none;
+  padding: 0;
+}
+
+.no-password-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.no-password-img {
+  width: 100%;
+}
+
+.no-password {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.info-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.password-detail-container {
+  border: 1px solid #b6c3ca;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.initial-container {
+  margin: 5px;
+}
+
+.initial {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 24px;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.detail-container {
+  margin: 5px;
+}
+
+.detail {
+  color: #ffffff;
+  font-size: 14px;
+  margin: 5px;
+}
+
+.stars {
+  width: 120px;
+}
+
+.delete-btn {
+  border: none;
+  background-color: transparent;
+}
+
+.delete-icon {
+  width: 18px;
+}
+
+@media all and (min-width: 576px) {
+  .main-container {
+    padding: 30px;
+  }
+
+  .app-logo {
+    width: 120px;
+  }
+
+  .partition-container {
+    padding: 15px;
+  }
+
+  .password-manager-sm-img {
+    margin: 15px;
+  }
+
+  .form-container {
+    padding: 15px;
+  }
+
+  .heading {
+    font-size: 20px;
+  }
+
+  .less-font-size {
+    font-size: 18px;
+  }
+
+  .input-el-container {
+    display: flex;
+    background-color: #f8fafc;
+    height: 50px;
+    width: 100%;
+  }
+
+  .input-el-icon {
+    width: 20px;
+    height: 20px;
+    margin: 10px;
+  }
+
+  .input-el {
+    font-size: 16px;
+    padding: 7px;
+    width: 100%;
+  }
+
+  .custom-btn {
+    padding: 12px 34px 12px 34px;
+    font-size: 16px;
+  }
+
+  .password-manager-lg-img {
+    display: none;
+  }
+
+  .count {
+    font-size: 18px;
+    width: 30px;
+    height: 20px;
+  }
+
+  .search-container {
+    width: 40%;
+    height: 35px;
+  }
+
+  .search-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .search-el {
+    font-size: 16px;
+  }
+
+  .label-for-show-password {
+    font-size: 16px;
+  }
+
+  .checkbox-el {
+    margin: 5px;
+    width: 20px;
+    height: 20px;
+  }
+
+  .password-detail-container {
+    padding: 15px;
+  }
+
+  .no-password-img {
+    width: 100%;
+  }
+
+  .no-password {
+    font-size: 24px;
+  }
+
+  .initial {
+    width: 34px;
+    height: 34px;
+    font-size: 26px;
+    margin: 10px;
+  }
+
+  .detail {
+    font-size: 18px;
+    margin: 5px;
+  }
+
+  .stars {
+    width: 160px;
+    margin: 10px;
+  }
+
+  .delete-icon {
+    width: 22px;
+  }
+}
+
+@media all and (min-width: 768px) {
+  .main-container {
+    padding: 40px;
+  }
+
+  .input-container {
+    flex-direction: row;
+    padding: 50px;
+  }
+
+  .app-logo {
+    width: 160px;
+  }
+
+  .password-manager-sm-img {
+    display: none;
+  }
+
+  .heading {
+    font-size: 24px;
+  }
+
+  .less-font-size {
+    font-size: 22px;
+  }
+
+  .input-el {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .custom-btn {
+    padding: 14px 36px 14px 36px;
+    font-size: 18px;
+  }
+
+  .form-container {
+    flex-grow: 1;
+  }
+
+  .password-manager-lg-img {
+    display: block;
+    margin: 10px;
+    width: 40%;
+  }
+
+  .password-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .password-detail-container {
+    width: 300px;
+    margin: 5px;
+    padding: 5px;
+  }
+
+  .count {
+    font-size: 22px;
+    width: 50px;
+    height: 30px;
+  }
+
+  .search-container {
+    width: 200px;
+    height: 40px;
+  }
+
+  .search-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .search-el {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .label-for-show-password {
+    font-size: 20px;
+  }
+
+  .checkbox-el {
+    margin: 5px;
+    width: 25px;
+    height: 25px;
+  }
+
+  .no-password-img {
+    width: 50%;
+  }
+
+  .no-password {
+    font-size: 28px;
+  }
+
+  .initial {
+    width: 36px;
+    height: 36px;
+    font-size: 28px;
+    margin: 10px;
+  }
+
+  .detail {
+    font-size: 22px;
+  }
+
+  .stars {
+    width: 140px;
+  }
+
+  .delete-icon {
+    width: 28px;
+  }
+}
